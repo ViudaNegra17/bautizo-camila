@@ -5,7 +5,7 @@ import confetti from 'canvas-confetti';
 
 function App() {
   const triggerConfetti = () => {
-    const duration = 3000;
+    const duration = 2000;
     const end = Date.now() + duration;
 
     const frame = () => {
@@ -29,6 +29,12 @@ function App() {
       }
     };
     frame();
+
+    setTimeout(() => {
+      const phoneNumber = "593987376637";
+      const message = encodeURIComponent("Confirmo mi asistencia, gracias por la invitacion");
+      window.open(`https://wa.me/${phoneNumber}?text=${message}`, "_blank");
+    }, 2500);
   };
 
   const containerVariants = {
